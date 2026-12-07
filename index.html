@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXA IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>NEXA IA</h1>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio">
+    <h2>Inteligência artificial para o seu negócio</h2>
+    <p>Soluções tecnológicas que economizam tempo e aumentam resultados.</p>
+    <a href="#contato">Fale conosco</a>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <article>
+      <h3>Automação</h3>
+      <p>Tarefas repetitivas feitas de forma automática.</p>
+    </article>
+    <article>
+      <h3>Chatbots</h3>
+      <p>Atendimento inteligente 24 horas.</p>
+    </article>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre a NEXA IA</h2>
+    <p>Somos uma microagência focada em levar IA para empresas.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <form>
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome">
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email">
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 NEXA IA. Todos os direitos reservados.</p>
+</footer>
+  
+<section class="config-panel">
+  <h2>Configurar NEXA ASSIST</h2>
+  <p>Personalize o atendimento da sua empresa</p>
+
+  <label>Nome da empresa</label>
+  <input id="config-nome" type="text" placeholder="Ex: Minha Empresa">
+
+  <label>Horário de funcionamento</label>
+  <input id="config-horario" type="text" placeholder="Ex: Segunda a sexta, das 8h às 18h">
+
+  <label>Endereço</label>
+  <input id="config-endereco" type="text" placeholder="Endereço da empresa">
+
+  <label>Serviços oferecidos</label>
+  <input id="config-servicos" type="text" placeholder="Ex: Vendas e atendimento">
+
+  <button id="salvar-config" type="button">Salvar configurações</button>
+</section>
+
+<div class="chatbot">
+  <div class="chat-header">
+    <h2>NEXA ASSIST</h2>
+    <p>Assistente virtual</p>
+  </div>
+
+  <div id="chat-messages">
+    <div class="bot-message">
+      Olá! Sou o assistente virtual.
+      Como posso ajudar você?
+    </div>
+  </div>
+
+  <form id="chat-form">
+    <input
+      type="text"
+      id="user-message"
+      placeholder="Digite sua mensagem..."
+      required
+    >
+    <button type="submit">Enviar</button>
+  </form>
+</div>
+ <script src="script.js"></script>
+</body>
+</html>
